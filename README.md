@@ -104,9 +104,9 @@ Vector Search  Keyword Search
 
 ## Retrieval Evaluation
 
-Retrieval quality is measured using a manually labelled evaluation dataset containing six customer support questions.
+Retrieval performance is evaluated using a manually labelled dataset of six Amazon UK customer-support questions.
 
-The evaluation measures how accurately the system retrieves relevant document chunks.
+The evaluation measures how effectively the system retrieves relevant document chunks for each question.
 
 | Metric | Result |
 |---|---:|
@@ -115,7 +115,13 @@ The evaluation measures how accurately the system retrieves relevant document ch
 | Evaluation Questions | 6 |
 | Retrieval Top-K | 5 |
 
-These results represent the current retrieval evaluation, not the accuracy of generated answers. Further improvements will focus on reducing irrelevant results and expanding the evaluation dataset.
+### Evaluation Insights
+
+- **High recall:** The system retrieves most of the relevant document chunks in the evaluation dataset.
+- **Room for improvement:** Precision can be improved by reducing irrelevant retrieved chunks.
+- **Continuous improvement:** Retrieval performance is being evaluated and refined through hybrid search and relevance filtering.
+
+**Evaluation scope:** These are initial results from a small evaluation dataset. They should not be interpreted as production-level performance or answer accuracy. Further testing with a larger and more diverse dataset is planned.
 
 ## Project Structure
 
