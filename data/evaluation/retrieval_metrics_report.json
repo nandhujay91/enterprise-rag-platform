@@ -1,0 +1,138 @@
+{
+    "dataset_name": "Amazon UK Customer Support RAG Evaluation",
+    "dataset_version": "1.0",
+    "k": 5,
+    "rrf_k": 60,
+    "total_evaluation_cases": 6,
+    "average_precision_at_k": 0.7667,
+    "average_recall_at_k": 0.9333,
+    "evaluation_results": [
+        {
+            "case_id": "refund_001",
+            "question": "How long does it take to receive a refund after returning an order?",
+            "retrieved_chunk_ids": [
+                "refunds.html_1",
+                "refunds.html_2",
+                "returns_policy.html_1",
+                "returns_policy.html_12"
+            ],
+            "relevant_chunk_ids": [
+                "refunds.html_1",
+                "refunds.html_2"
+            ],
+            "matched_chunk_ids": [
+                "refunds.html_1",
+                "refunds.html_2"
+            ],
+            "retrieved_count": 4,
+            "relevant_count": 2,
+            "matched_count": 2,
+            "precision_at_k": 0.5,
+            "recall_at_k": 1.0
+        },
+        {
+            "case_id": "cancel_001",
+            "question": "How can I cancel an order on Amazon UK?",
+            "retrieved_chunk_ids": [
+                "cancel_orders.html_1"
+            ],
+            "relevant_chunk_ids": [
+                "cancel_orders.html_1"
+            ],
+            "matched_chunk_ids": [
+                "cancel_orders.html_1"
+            ],
+            "retrieved_count": 1,
+            "relevant_count": 1,
+            "matched_count": 1,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0
+        },
+        {
+            "case_id": "tracking_001",
+            "question": "How can I track my Amazon delivery?",
+            "retrieved_chunk_ids": [
+                "tracking_package.html_1"
+            ],
+            "relevant_chunk_ids": [
+                "tracking_package.html_1"
+            ],
+            "matched_chunk_ids": [
+                "tracking_package.html_1"
+            ],
+            "retrieved_count": 1,
+            "relevant_count": 1,
+            "matched_count": 1,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0
+        },
+        {
+            "case_id": "late_delivery_001",
+            "question": "What should I do if my Amazon package is late?",
+            "retrieved_chunk_ids": [
+                "late_deliveries.html_1",
+                "late_deliveries.html_2"
+            ],
+            "relevant_chunk_ids": [
+                "late_deliveries.html_1",
+                "late_deliveries.html_2"
+            ],
+            "matched_chunk_ids": [
+                "late_deliveries.html_1",
+                "late_deliveries.html_2"
+            ],
+            "retrieved_count": 2,
+            "relevant_count": 2,
+            "matched_count": 2,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0
+        },
+        {
+            "case_id": "payment_001",
+            "question": "How can I update or change my payment method?",
+            "retrieved_chunk_ids": [
+                "manage_payment_methods.html_1",
+                "manage_payment_methods.html_2"
+            ],
+            "relevant_chunk_ids": [
+                "manage_payment_methods.html_1"
+            ],
+            "matched_chunk_ids": [
+                "manage_payment_methods.html_1"
+            ],
+            "retrieved_count": 2,
+            "relevant_count": 1,
+            "matched_count": 1,
+            "precision_at_k": 0.5,
+            "recall_at_k": 1.0
+        },
+        {
+            "case_id": "return_policy_001",
+            "question": "What is Amazon UK's return policy?",
+            "retrieved_chunk_ids": [
+                "returns_policy.html_9",
+                "returns_policy.html_10",
+                "returns_policy.html_1",
+                "returns_policy.html_4",
+                "returns_policy.html_5"
+            ],
+            "relevant_chunk_ids": [
+                "returns_policy.html_1",
+                "returns_policy.html_2",
+                "returns_policy.html_3",
+                "returns_policy.html_4",
+                "returns_policy.html_5"
+            ],
+            "matched_chunk_ids": [
+                "returns_policy.html_1",
+                "returns_policy.html_4",
+                "returns_policy.html_5"
+            ],
+            "retrieved_count": 5,
+            "relevant_count": 5,
+            "matched_count": 3,
+            "precision_at_k": 0.6,
+            "recall_at_k": 0.6
+        }
+    ]
+}

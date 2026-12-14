@@ -1,0 +1,56 @@
+
+{
+  "dataset_name": "Amazon UK Customer Support RAG Evaluation",
+  "dataset_version": "1.0",
+  "description": "Manually verified relevant document chunks for evaluating hybrid retrieval performance.",
+  "evaluation_cases": [
+    {
+      "id": "refund_001",
+      "question": "How long does it take to receive a refund after returning an order?",
+      "relevant_chunk_ids": [
+        "refunds.html_1",
+        "refunds.html_2"
+      ]
+    },
+    {
+      "id": "cancel_001",
+      "question": "How can I cancel an order on Amazon UK?",
+      "relevant_chunk_ids": [
+        "cancel_orders.html_1"
+      ]
+    },
+    {
+      "id": "tracking_001",
+      "question": "How can I track my Amazon delivery?",
+      "relevant_chunk_ids": [
+        "tracking_package.html_1"
+      ]
+    },
+    {
+      "id": "late_delivery_001",
+      "question": "What should I do if my Amazon package is late?",
+      "relevant_chunk_ids": [
+        "late_deliveries.html_1",
+        "late_deliveries.html_2"
+      ]
+    },
+    {
+      "id": "payment_001",
+      "question": "How can I update or change my payment method?",
+      "relevant_chunk_ids": [
+        "manage_payment_methods.html_1"
+      ]
+    },
+    {
+      "id": "return_policy_001",
+      "question": "What is Amazon UK's return policy?",
+      "relevant_chunk_ids": [
+        "returns_policy.html_1",
+        "returns_policy.html_2",
+        "returns_policy.html_3",
+        "returns_policy.html_4",
+        "returns_policy.html_5"
+      ]
+    }
+  ]
+}

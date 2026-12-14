@@ -1,0 +1,33 @@
+
+company: Amazon
+marketplace: Amazon UK
+base_url: https://www.amazon.co.uk
+
+documents:
+  - name: Customer Service
+    filename: customer_service.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GSD587LKW72HKU2V
+
+  - name: Returns Policy
+    filename: returns_policy.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GKM69DUUYKQWKWX7
+
+  - name: Refunds
+    filename: refunds.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GKQNFKFK5CF3C54B
+
+  - name: Tracking Your Package
+    filename: tracking_package.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GENAFPTNLHV7ZACW
+
+  - name: Late Deliveries
+    filename: late_deliveries.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GL669SSDXFCJ2ZA6
+
+  - name: Cancel Orders
+    filename: cancel_orders.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GSL37WQTJZUYA9QE
+
+  - name: Manage Payment Methods
+    filename: manage_payment_methods.html
+    url: https://digprjsurvey.amazon.co.uk/csad/help/node/GNQFBWDZJN838JZF
